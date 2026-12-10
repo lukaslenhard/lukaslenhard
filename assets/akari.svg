@@ -1,35 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="200" viewBox="0 0 580 200">
-<style>
-.blink{animation:blink ease-in-out infinite}
-.drift{animation:drift ease-in-out infinite alternate}
-@keyframes blink{0%,100%{opacity:.08}45%{opacity:1}60%{opacity:.9}}
-@keyframes drift{from{transform:translate(0,0)}to{transform:translate(var(--dx),var(--dy))}}
-.fade{animation:fade 1.6s ease-out both}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-text{font-family:'Segoe UI','Inter','Noto Sans',Helvetica,Arial,sans-serif}
-.jp{font-family:'Noto Serif CJK JP','Yu Mincho','Hiragino Mincho ProN','MS Mincho',serif}
-</style><defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0706"/><stop offset=".65" stop-color="#1c0f0b"/><stop offset="1" stop-color="#2b1610"/></linearGradient>
-<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset=".35" stop-color="#ffb04a" stop-opacity=".35"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
-<radialGradient id="moon" cx=".82" cy=".22" r=".35"><stop offset="0" stop-color="#ffb4a7" stop-opacity=".18"/><stop offset="1" stop-color="#ffb4a7" stop-opacity="0"/></radialGradient>
-<linearGradient id="title" x1="0" x2="1"><stop offset="0" stop-color="#ffe3b3"/><stop offset="1" stop-color="#ffb4a7"/></linearGradient>
-<clipPath id="round"><rect width="580" height="200" rx="18"/></clipPath>
-</defs>
-<g clip-path="url(#round)">
-<rect width="580" height="200" fill="url(#sky)"/>
-<text x="510" y="150" class="jp" font-size="150" fill="#eebf6a" fill-opacity=".09" text-anchor="middle">灯</text>
-<g class="drift" style="--dx:-20px;--dy:-24px;animation-duration:14.0s;animation-delay:-2.8s"><g class="blink" style="animation-duration:5.6s;animation-delay:-2.8s"><circle cx="249" cy="158" r="10.7" fill="url(#glow)"/><circle cx="249" cy="158" r="2.1" fill="#fff1c9"/></g></g>
-<g class="drift" style="--dx:0px;--dy:-20px;animation-duration:11.5s;animation-delay:-2.2s"><g class="blink" style="animation-duration:4.7s;animation-delay:-2.2s"><circle cx="366" cy="174" r="7.8" fill="url(#glow)"/><circle cx="366" cy="174" r="1.6" fill="#fff1c9"/></g></g>
-<g class="drift" style="--dx:28px;--dy:-18px;animation-duration:10.1s;animation-delay:-4.8s"><g class="blink" style="animation-duration:4.2s;animation-delay:-4.8s"><circle cx="301" cy="177" r="8.0" fill="url(#glow)"/><circle cx="301" cy="177" r="1.6" fill="#fff1c9"/></g></g>
-<g class="drift" style="--dx:-7px;--dy:7px;animation-duration:14.6s;animation-delay:-5.6s"><g class="blink" style="animation-duration:2.7s;animation-delay:-5.6s"><circle cx="529" cy="186" r="11.3" fill="url(#glow)"/><circle cx="529" cy="186" r="2.3" fill="#fff1c9"/></g></g>
-<g class="drift" style="--dx:21px;--dy:4px;animation-duration:10.6s;animation-delay:-2.4s"><g class="blink" style="animation-duration:3.3s;animation-delay:-2.4s"><circle cx="465" cy="39" r="14.1" fill="url(#glow)"/><circle cx="465" cy="39" r="2.8" fill="#fff1c9"/></g></g>
-<g class="drift" style="--dx:-15px;--dy:0px;animation-duration:17.1s;animation-delay:-0.7s"><g class="blink" style="animation-duration:3.8s;animation-delay:-0.7s"><circle cx="138" cy="82" r="11.7" fill="url(#glow)"/><circle cx="138" cy="82" r="2.3" fill="#fff1c9"/></g></g>
-<g class="drift" style="--dx:-23px;--dy:-4px;animation-duration:14.0s;animation-delay:-5.0s"><g class="blink" style="animation-duration:2.6s;animation-delay:-5.0s"><circle cx="42" cy="111" r="13.8" fill="url(#glow)"/><circle cx="42" cy="111" r="2.8" fill="#fff1c9"/></g></g>
-<g class="drift" style="--dx:10px;--dy:-9px;animation-duration:12.9s;animation-delay:-2.6s"><g class="blink" style="animation-duration:4.5s;animation-delay:-2.6s"><circle cx="359" cy="65" r="10.8" fill="url(#glow)"/><circle cx="359" cy="65" r="2.2" fill="#fff1c9"/></g></g>
-<g class="drift" style="--dx:17px;--dy:-9px;animation-duration:10.6s;animation-delay:-4.6s"><g class="blink" style="animation-duration:3.3s;animation-delay:-4.6s"><circle cx="33" cy="121" r="11.4" fill="url(#glow)"/><circle cx="33" cy="121" r="2.3" fill="#fff1c9"/></g></g>
-<text x="28" y="58" font-size="30" font-weight="700" fill="url(#title)">Akari <tspan class="jp" font-weight="400" fill="#eebf6a">灯</tspan></text>
-<text x="30" y="80" font-size="13" fill="#755c58" letter-spacing="2">LIGHT</text>
-<text x="28" y="108" font-size="15" fill="#a98984">A school filing app: sorts class files by subject and</text><text x="28" y="130" font-size="15" fill="#a98984">topic, and fills in worksheets with Claude.</text><rect x="28" y="160" width="68" height="24" rx="12" fill="#362623"/><text x="62" y="176.5" font-size="12" fill="#eebf6a" text-anchor="middle">Python</text><rect x="103.6" y="160" width="98" height="24" rx="12" fill="#362623"/><text x="153" y="176.5" font-size="12" fill="#eebf6a" text-anchor="middle">Claude API</text><rect x="209.6" y="160" width="45" height="24" rx="12" fill="#362623"/><text x="232" y="176.5" font-size="12" fill="#eebf6a" text-anchor="middle">PDF</text><rect x="262.4" y="160" width="68" height="24" rx="12" fill="#362623"/><text x="296" y="176.5" font-size="12" fill="#eebf6a" text-anchor="middle">Web UI</text>
-</g>
-<rect x=".5" y=".5" width="579" height="199" rx="18" fill="none" stroke="#42312e"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="240" viewBox="0 0 580 240"><style>
+.b{animation:b ease-in-out infinite}.d{animation:d ease-in-out infinite alternate}
+@keyframes b{0%,100%{opacity:.05}45%{opacity:1}60%{opacity:.85}}
+@keyframes d{from{transform:translate(0,0)}to{transform:translate(var(--x),var(--y))}}
+text{font-family:'Inter','Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.jp{font-family:'Noto Serif CJK JP','Yu Mincho','Hiragino Mincho ProN',serif}
+</style>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#ffe08a" stop-opacity=".95"/><stop offset=".3" stop-color="#ffb347" stop-opacity=".4"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="580" height="240" rx="16"/></clipPath>
+<radialGradient id="lamp"><stop offset="0" stop-color="#ffb347" stop-opacity=".35"/><stop offset=".5" stop-color="#d0603a" stop-opacity=".1"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<filter id="glowf" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset=".4" stop-color="#000" stop-opacity="0"/><stop offset=".85" stop-color="#000" stop-opacity=".92"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="580" height="240" fill="#0c0807"/><circle cx="290.0" cy="110.0" r="190" fill="url(#lamp)"/><text x="290.0" y="158.0" text-anchor="middle" class="jp" font-size="120" fill="#ffd89a" filter="url(#glowf)">灯</text><rect width="580" height="240" fill="url(#v)"/><g class="d" style="--x:-8px;--y:6px;animation-duration:12.5s;animation-delay:-4.1s"><g class="b" style="animation-duration:4.2s;animation-delay:-4.1s"><circle cx="349" cy="6" r="17.7" fill="url(#g)"/><circle cx="349" cy="6" r="2.9" fill="#fff6d8"/></g></g><g class="d" style="--x:37px;--y:12px;animation-duration:10.2s;animation-delay:-3.3s"><g class="b" style="animation-duration:4.2s;animation-delay:-3.3s"><circle cx="397" cy="15" r="13.3" fill="url(#g)"/><circle cx="397" cy="15" r="2.2" fill="#fff6d8"/></g></g><g class="d" style="--x:-2px;--y:-16px;animation-duration:9.5s;animation-delay:-7.2s"><g class="b" style="animation-duration:4.7s;animation-delay:-7.2s"><circle cx="81" cy="100" r="16.1" fill="url(#g)"/><circle cx="81" cy="100" r="2.7" fill="#fff6d8"/></g></g><g class="d" style="--x:-24px;--y:-20px;animation-duration:13.5s;animation-delay:-0.2s"><g class="b" style="animation-duration:3.6s;animation-delay:-0.2s"><circle cx="528" cy="30" r="15.7" fill="url(#g)"/><circle cx="528" cy="30" r="2.6" fill="#fff6d8"/></g></g><g class="d" style="--x:-30px;--y:-7px;animation-duration:10.0s;animation-delay:-5.8s"><g class="b" style="animation-duration:3.2s;animation-delay:-5.8s"><circle cx="209" cy="143" r="8.9" fill="url(#g)"/><circle cx="209" cy="143" r="1.5" fill="#fff6d8"/></g></g><g class="d" style="--x:2px;--y:-23px;animation-duration:9.6s;animation-delay:-3.3s"><g class="b" style="animation-duration:4.7s;animation-delay:-3.3s"><circle cx="307" cy="100" r="11.6" fill="url(#g)"/><circle cx="307" cy="100" r="1.9" fill="#fff6d8"/></g></g><g class="d" style="--x:29px;--y:-20px;animation-duration:13.9s;animation-delay:-4.9s"><g class="b" style="animation-duration:5.3s;animation-delay:-4.9s"><circle cx="368" cy="122" r="16.5" fill="url(#g)"/><circle cx="368" cy="122" r="2.7" fill="#fff6d8"/></g></g><g class="d" style="--x:-23px;--y:15px;animation-duration:15.1s;animation-delay:-7.4s"><g class="b" style="animation-duration:3.0s;animation-delay:-7.4s"><circle cx="515" cy="73" r="11.0" fill="url(#g)"/><circle cx="515" cy="73" r="1.8" fill="#fff6d8"/></g></g><g class="d" style="--x:27px;--y:-11px;animation-duration:14.3s;animation-delay:-0.8s"><g class="b" style="animation-duration:2.9s;animation-delay:-0.8s"><circle cx="144" cy="167" r="10.4" fill="url(#g)"/><circle cx="144" cy="167" r="1.7" fill="#fff6d8"/></g></g><g class="d" style="--x:15px;--y:11px;animation-duration:15.7s;animation-delay:-1.6s"><g class="b" style="animation-duration:2.9s;animation-delay:-1.6s"><circle cx="236" cy="158" r="8.0" fill="url(#g)"/><circle cx="236" cy="158" r="1.3" fill="#fff6d8"/></g></g>
+<text x="26" y="216" font-size="26" font-weight="700" fill="#fff">Akari <tspan class="jp" font-weight="400" fill="#ffb48a">灯</tspan></text></g>
+<rect x=".5" y=".5" width="579" height="239" rx="16" fill="none" stroke="#ffffff" stroke-opacity=".08"/></svg>
