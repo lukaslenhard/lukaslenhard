@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="200" viewBox="0 0 580 200">
+<style>
+.blink{animation:blink ease-in-out infinite}
+.drift{animation:drift ease-in-out infinite alternate}
+@keyframes blink{0%,100%{opacity:.08}45%{opacity:1}60%{opacity:.9}}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(var(--dx),var(--dy))}}
+.fade{animation:fade 1.6s ease-out both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+text{font-family:'Segoe UI','Inter','Noto Sans',Helvetica,Arial,sans-serif}
+.jp{font-family:'Noto Serif CJK JP','Yu Mincho','Hiragino Mincho ProN','MS Mincho',serif}
+</style><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0706"/><stop offset=".65" stop-color="#1c0f0b"/><stop offset="1" stop-color="#2b1610"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset=".35" stop-color="#ffb04a" stop-opacity=".35"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="moon" cx=".82" cy=".22" r=".35"><stop offset="0" stop-color="#ffb4a7" stop-opacity=".18"/><stop offset="1" stop-color="#ffb4a7" stop-opacity="0"/></radialGradient>
+<linearGradient id="title" x1="0" x2="1"><stop offset="0" stop-color="#ffe3b3"/><stop offset="1" stop-color="#ffb4a7"/></linearGradient>
+<clipPath id="round"><rect width="580" height="200" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect width="580" height="200" fill="url(#sky)"/>
+<text x="510" y="150" class="jp" font-size="150" fill="#ffb4a7" fill-opacity=".09" text-anchor="middle">蛍</text>
+<g class="drift" style="--dx:30px;--dy:-7px;animation-duration:11.1s;animation-delay:-2.4s"><g class="blink" style="animation-duration:3.6s;animation-delay:-2.4s"><circle cx="103" cy="169" r="12.2" fill="url(#glow)"/><circle cx="103" cy="169" r="2.4" fill="#fff1c9"/></g></g>
+<g class="drift" style="--dx:19px;--dy:4px;animation-duration:17.2s;animation-delay:-2.8s"><g class="blink" style="animation-duration:2.9s;animation-delay:-2.8s"><circle cx="457" cy="128" r="15.9" fill="url(#glow)"/><circle cx="457" cy="128" r="3.2" fill="#fff1c9"/></g></g>
+<g class="drift" style="--dx:5px;--dy:8px;animation-duration:12.4s;animation-delay:-5.8s"><g class="blink" style="animation-duration:3.2s;animation-delay:-5.8s"><circle cx="42" cy="63" r="8.1" fill="url(#glow)"/><circle cx="42" cy="63" r="1.6" fill="#fff1c9"/></g></g>
+<g class="drift" style="--dx:-24px;--dy:-4px;animation-duration:14.6s;animation-delay:-5.7s"><g class="blink" style="animation-duration:5.2s;animation-delay:-5.7s"><circle cx="488" cy="91" r="9.3" fill="url(#glow)"/><circle cx="488" cy="91" r="1.9" fill="#fff1c9"/></g></g>
+<g class="drift" style="--dx:6px;--dy:-2px;animation-duration:10.8s;animation-delay:-1.5s"><g class="blink" style="animation-duration:3.2s;animation-delay:-1.5s"><circle cx="138" cy="76" r="8.3" fill="url(#glow)"/><circle cx="138" cy="76" r="1.7" fill="#fff1c9"/></g></g>
+<g class="drift" style="--dx:-18px;--dy:3px;animation-duration:13.9s;animation-delay:-1.9s"><g class="blink" style="animation-duration:3.1s;animation-delay:-1.9s"><circle cx="26" cy="69" r="13.1" fill="url(#glow)"/><circle cx="26" cy="69" r="2.6" fill="#fff1c9"/></g></g>
+<g class="drift" style="--dx:-25px;--dy:-19px;animation-duration:15.3s;animation-delay:-3.8s"><g class="blink" style="animation-duration:4.4s;animation-delay:-3.8s"><circle cx="54" cy="28" r="10.6" fill="url(#glow)"/><circle cx="54" cy="28" r="2.1" fill="#fff1c9"/></g></g>
+<g class="drift" style="--dx:4px;--dy:-12px;animation-duration:12.7s;animation-delay:-1.9s"><g class="blink" style="animation-duration:5.8s;animation-delay:-1.9s"><circle cx="241" cy="61" r="9.8" fill="url(#glow)"/><circle cx="241" cy="61" r="2.0" fill="#fff1c9"/></g></g>
+<g class="drift" style="--dx:-18px;--dy:-25px;animation-duration:17.1s;animation-delay:-4.4s"><g class="blink" style="animation-duration:3.2s;animation-delay:-4.4s"><circle cx="487" cy="189" r="10.3" fill="url(#glow)"/><circle cx="487" cy="189" r="2.1" fill="#fff1c9"/></g></g>
+<text x="28" y="58" font-size="30" font-weight="700" fill="url(#title)">Hotaru <tspan class="jp" font-weight="400" fill="#ffb4a7">蛍</tspan></text>
+<text x="30" y="80" font-size="13" fill="#755c58" letter-spacing="2">FIREFLY</text>
+<text x="28" y="108" font-size="15" fill="#a98984">A firefly-themed CachyOS desktop on Hyprland, where</text><text x="28" y="130" font-size="15" fill="#a98984">the whole system takes its colours from your wallpaper.</text><rect x="28" y="160" width="68" height="24" rx="12" fill="#362623"/><text x="62" y="176.5" font-size="12" fill="#ffb4a7" text-anchor="middle">Python</text><rect x="103.6" y="160" width="83" height="24" rx="12" fill="#362623"/><text x="145" y="176.5" font-size="12" fill="#ffb4a7" text-anchor="middle">Hyprland</text><rect x="194.39999999999998" y="160" width="52" height="24" rx="12" fill="#362623"/><text x="221" y="176.5" font-size="12" fill="#ffb4a7" text-anchor="middle">GTK4</text><rect x="254.79999999999998" y="160" width="75" height="24" rx="12" fill="#362623"/><text x="292" y="176.5" font-size="12" fill="#ffb4a7" text-anchor="middle">matugen</text>
+</g>
+<rect x=".5" y=".5" width="579" height="199" rx="18" fill="none" stroke="#42312e"/>
+</svg>
