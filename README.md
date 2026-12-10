@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,arch,linux,bash,git,idea,clion&theme=dark&perline=9" alt="tools"/>
+<img src="assets/tools.svg" height="56" alt="Python, C#, Java, Arch, Linux, Git, JetBrains, Microsoft"/>
 
 <img src="assets/footer.svg" width="100%" alt=""/>
 
